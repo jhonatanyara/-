@@ -37,6 +37,24 @@
 },
 {
   "directory": "C:/Estruccomputacionales/4100901-Room_Control-CubeMX/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.19.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32L476xx -DUSE_HAL_DRIVER -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Inc -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\4100901-Room_Control-CubeMX.dir\\Src\\led_driver.c.obj -c C:\\Estruccomputacionales\\4100901-Room_Control-CubeMX\\Src\\led_driver.c",
+  "file": "C:\\Estruccomputacionales\\4100901-Room_Control-CubeMX\\Src\\led_driver.c",
+  "output": "CMakeFiles\\4100901-Room_Control-CubeMX.dir\\Src\\led_driver.c.obj"
+},
+{
+  "directory": "C:/Estruccomputacionales/4100901-Room_Control-CubeMX/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.19.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32L476xx -DUSE_HAL_DRIVER -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Inc -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\4100901-Room_Control-CubeMX.dir\\Src\\ring_buffer.c.obj -c C:\\Estruccomputacionales\\4100901-Room_Control-CubeMX\\Src\\ring_buffer.c",
+  "file": "C:\\Estruccomputacionales\\4100901-Room_Control-CubeMX\\Src\\ring_buffer.c",
+  "output": "CMakeFiles\\4100901-Room_Control-CubeMX.dir\\Src\\ring_buffer.c.obj"
+},
+{
+  "directory": "C:/Estruccomputacionales/4100901-Room_Control-CubeMX/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.19.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32L476xx -DUSE_HAL_DRIVER -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Inc -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\4100901-Room_Control-CubeMX.dir\\Src\\keypad_driver.c.obj -c C:\\Estruccomputacionales\\4100901-Room_Control-CubeMX\\Src\\keypad_driver.c",
+  "file": "C:\\Estruccomputacionales\\4100901-Room_Control-CubeMX\\Src\\keypad_driver.c",
+  "output": "CMakeFiles\\4100901-Room_Control-CubeMX.dir\\Src\\keypad_driver.c.obj"
+},
+{
+  "directory": "C:/Estruccomputacionales/4100901-Room_Control-CubeMX/build/Debug",
   "command": "C:\\ST\\STM32CubeCLT_1.19.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32L476xx -DUSE_HAL_DRIVER -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Inc -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -IC:/Estruccomputacionales/4100901-Room_Control-CubeMX/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Src\\system_stm32l4xx.c.obj -c C:\\Estruccomputacionales\\4100901-Room_Control-CubeMX\\Src\\system_stm32l4xx.c",
   "file": "C:\\Estruccomputacionales\\4100901-Room_Control-CubeMX\\Src\\system_stm32l4xx.c",
   "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Src\\system_stm32l4xx.c.obj"
