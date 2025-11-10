@@ -1,0 +1,26 @@
+# ninja log v5
+83	1225	7827692203254798	CMakeFiles/4100901-Room_Control-CubeMX.dir/Src/sysmem.c.obj	fc01a5a288d3bcd5
+144	1267	7827692203294927	CMakeFiles/4100901-Room_Control-CubeMX.dir/startup_stm32l476xx.s.obj	23aee14ae0576736
+228	2301	7827692212528988	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart.c.obj	d672b06b6a68ba2b
+11	1368	7827692204733654	CMakeFiles/4100901-Room_Control-CubeMX.dir/Src/main.c.obj	42439d064c1b9e6f
+1227	2679	7827692217772428	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.obj	fd059d4e9f88e73
+61	1465	7827692205284182	CMakeFiles/4100901-Room_Control-CubeMX.dir/Src/stm32l4xx_hal_msp.c.obj	623e3fcc682784c3
+109	1415	7827692204972434	CMakeFiles/4100901-Room_Control-CubeMX.dir/Src/syscalls.c.obj	79af6dd18ab4ecb4
+177	1746	7827692208003876	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Src/system_stm32l4xx.c.obj	ad8a2c1a3b47e9d2
+33	1560	7827692206115890	CMakeFiles/4100901-Room_Control-CubeMX.dir/Src/stm32l4xx_it.c.obj	194ce129e292b41d
+3984	4340	7827692234590118	4100901-Room_Control-CubeMX.elf	a5b61f6d3a394d65
+267	2217	7827692211622694	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart_ex.c.obj	1d9a96eb07b6ae5a
+2879	3969	7827692230982532	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.obj	c7829aed8a61bf9c
+378	2255	7827692212057695	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.obj	884e88ca14ca020b
+1369	2751	7827692218006054	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.obj	ff654e890f6e0ed
+1267	2878	7827692219553215	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.obj	9460a2d9265cb589
+2679	3835	7827692229624564	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.obj	ab902c471c123b01
+1416	2945	7827692220556924	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.obj	510bce3032b79892
+1564	3020	7827692220637408	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.obj	275528cc4db25e85
+1465	3021	7827692221094763	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.obj	9803122098d3f4cb
+1746	3508	7827692226354421	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.obj	91e3231aa6721af4
+2217	3514	7827692226354421	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.obj	e972d93fdd8a5f49
+2301	3598	7827692227270817	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.obj	9bc5353b71614a94
+2255	3640	7827692227696028	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.obj	256f8a95b632378c
+2751	3933	7827692230629731	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.obj	2912c9f5251dfa6
+2945	3983	7827692231102002	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.obj	bebebc9b263afdf0
