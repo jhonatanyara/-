@@ -5,7 +5,7 @@
 24	1798	7844948099510652	CMakeFiles/4100901-Room_Control-CubeMX.dir/Src/main.c.obj	40952509f7b762d2
 1296	2098	7839794853477487	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.obj	bcac7a11b91ae333
 48	584	7843588329269758	CMakeFiles/4100901-Room_Control-CubeMX.dir/Src/stm32l4xx_hal_msp.c.obj	18fc67ea82a2aa2d
-4	351	7845125937791888	build.ninja	9f7afe668463cff2
+4	351	7845134646181450	build.ninja	9f7afe668463cff2
 317	672	7839794839229389	CMakeFiles/4100901-Room_Control-CubeMX.dir/Src/syscalls.c.obj	600d2f1fa1375097
 743	1296	7839794845333830	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Src/system_stm32l4xx.c.obj	6919909307a9ed45
 27	555	7843588329087450	CMakeFiles/4100901-Room_Control-CubeMX.dir/Src/stm32l4xx_it.c.obj	c05787a481d5f589
