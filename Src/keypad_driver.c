@@ -27,7 +27,7 @@ static uint8_t keypad_debounce(uint16_t col_pin) {
 }
 
 
-// Inicializa el keypad: pone todas las filas en bajo
+// Inicializa el keypad: pone todas las filas en bajo 
 void keypad_init(keypad_handle_t* keypad) {
     for (int i = 0; i < KEYPAD_ROWS; i++) {
         HAL_GPIO_WritePin(keypad->row_ports[i], keypad->row_pins[i], GPIO_PIN_RESET);

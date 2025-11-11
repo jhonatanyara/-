@@ -102,7 +102,7 @@ void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)// Callback de recepción
 void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin) {// Callback de interrupción EXTI para las columnas del keypad
     char key = keypad_scan(&keypad, GPIO_Pin);
     if (key != '\0') {
-        ring_buffer_write(&keypad_rb, (uint8_t)key);
+        ring_buffer_write(&keypad_rb,  (uint8_t)key);
     }
 }
 /* USER CODE END 0 */
